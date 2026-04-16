@@ -1,6 +1,6 @@
 import { v4 as uuidv4 } from 'uuid';
 
-export const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzJy_Yc7rVmDJXtKuFqy9lPOydXc_81NxGlztsD5dBN2cdQoA5UjtKGdsqc1VZzpOi3aw/exec';
+export const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxs2HaNfyqv-Nx6oBShlW1ja1Vq6AjE2vBRSS5k5Xu_lxh2ZNxDku6WwMRdkQ-Ta7FBug/exec';
 
 export interface SubmissionPayload {
   respondent_id: string;
