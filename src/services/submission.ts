@@ -89,14 +89,15 @@ export async function submitResults(payload: SubmissionPayload): Promise<void> {
     return;
   }
 
-  const response = await fetch(APPS_SCRIPT_URL, {
-    method: 'POST',
-    mode: 'no-cors',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload),
-  });
-
-  if (!response.ok) {
-    throw new Error(`Submission failed: ${response.status}`);
+  try {
+    await fetch(APPS_SCRIPT_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+  } catch (err) {
+    console.error('[Submission] Failed to submit results:', err);
+    throw err;
   }
 }
